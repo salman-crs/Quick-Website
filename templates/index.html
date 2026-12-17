@@ -12,6 +12,12 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <script src="{{ url_for('static', filename='js/newrelic.js') }}"></script>
+    <script>
+      if (window.localStorage.getItem("nr-owner") === "mohd-salman" && window.newrelic) {
+        window.newrelic.setUserId("Mohd Salman");
+        window.newrelic.setCustomAttribute("visitor_type", "owner");
+      }
+    </script>
   </head>
   <body>
     <nav class="navbar navbar-expand-lg site-nav">
